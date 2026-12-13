@@ -1,0 +1,40 @@
+# Task 3 – Flicker-Free LCD Display Engine
+
+## Project Overview
+This task focuses on developing a flicker-free LCD display engine for a 16-cell Battery Management System (BMS) using an ESP32.
+
+## Objectives
+- Avoid unnecessary LCD clearing operations.
+- Update only the characters that have changed.
+- Display three information pages automatically.
+- Use a non-blocking timer for page rotation.
+- Give critical battery faults display priority.
+- Maintain the fault screen until the fault condition clears.
+
+## LCD Display Pages
+
+1. **Battery Status:** Displays the weakest and strongest cell voltages.
+2. **System State:** Displays battery and relay status.
+3. **Telemetry Information:** Displays discharge current and voltage imbalance.
+
+## Fault Display
+The LCD immediately displays a dedicated fault message for:
+- Overvoltage
+- Undervoltage
+- Sensor Abnormality
+
+The normal display resumes after the fault clears.
+
+## Implementation
+The project uses an ESP32, 16x2 I2C LCD, and non-blocking timer logic. Character comparison is used to update only changed LCD positions, reducing unnecessary display refreshes.
+
+## Testing
+- Automatic page rotation
+- Overvoltage fault display
+- Undervoltage fault display
+- Sensor abnormality display
+- Fault recovery
+- Flicker-free LCD operation
+
+## Conclusion
+The flicker-free LCD display engine provides clear battery information, automatic page rotation, and immediate critical fault notifications without unnecessary LCD clearing.
