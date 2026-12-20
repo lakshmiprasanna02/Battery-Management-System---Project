@@ -62,17 +62,13 @@ The dashboard displays:
 
 ## Screenshots
 
-### Wokwi Simulation
-![Wokwi Simulation](Wokwi_Simulation.png)
+![Wokwi Simulation](wokwi%20simulation.png)
 
-### Blynk Live Dashboard
-![Blynk Dashboard](Blynk_Live_Dashboard.png)
+![Blynk Dashboard](blynk%20live%20dashboard.png)
 
-### Offline Queue Storage
-![Offline Queue 40](Offline_Queue_40.png)
+![Offline Queue](offline%20queue.png)
 
-### Queue Recovery
-![Queue Recovery 0](Queue_Recovery_0.png)
+![Queue Recovery](queue%20recovery.png)
 
 ## Source Code
 File: `BMS_Task_5.ino`
