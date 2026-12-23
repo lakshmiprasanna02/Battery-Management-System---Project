@@ -90,7 +90,7 @@ Successfully developed and verified an enterprise-level BMS analytics and decisi
 ![Fault History](Fault%20History.png)
 
 ### 5. Executive Summary
-![Executive Summary](Executive%20summary.png)
+![Executive summary](Executive%20summary.png)
 
 ## Author
 **Lakshmi Prasanna Pogabandi**  
