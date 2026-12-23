@@ -79,7 +79,6 @@ Successfully developed and verified an enterprise-level BMS analytics and decisi
 ### 1. Blynk Dashboard
 ![Blynk Dashboard](Blynk%20Dashboard.png)
 
-### 2. Historical Battery Trends
 ### 2. Historical Battery Current & Battery SoC
 ![Historical Battery Current & Battery SoC](Historical%20Battery%20current%20%26%20Battery%20soc.png)
 
@@ -90,7 +89,7 @@ Successfully developed and verified an enterprise-level BMS analytics and decisi
 ![Fault History](Fault%20History.png)
 
 ### 5. Executive Summary
-![Executive summary](Executive%20summary.png)
+![Executive Summary](Executive%20Summary.png)
 
 ## Author
 **Lakshmi Prasanna Pogabandi**  
