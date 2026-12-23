@@ -74,6 +74,24 @@ The historical graphs, risk score, fault history, maintenance recommendations, s
 ## Project Outcome
 Successfully developed and verified an enterprise-level BMS analytics and decision dashboard with real-time monitoring, historical trends, fault tracking, and maintenance recommendations.
 
+## Screenshots
+
+### 1. Blynk Dashboard
+![Blynk Dashboard](Blynk%20Dashboard.png)
+
+### 2. Historical Battery Trends
+### 2. Historical Battery Current & Battery SoC
+![Historical Battery Current & Battery SoC](Historical%20Battery%20current%20%26%20Battery%20soc.png)
+
+### 3. Risk Analytics
+![Risk Analytics](Risk%20Analytics.png)
+
+### 4. Fault History
+![Fault History](Fault%20History.png)
+
+### 5. Executive Summary
+![Executive Summary](Executive%20summary.png)
+
 ## Author
 **Lakshmi Prasanna Pogabandi**  
 Department of Electronics and Communication Engineering
